@@ -1,0 +1,9 @@
+Authentication verifies the identity of a user.
+
+Authorization determines what an authenticated user is allowed to access.
+
+Rate limiting controls the number of requests a client can make within a specific time window.
+
+A refresh token can be used to obtain a new access token without requiring the user to authenticate again.
+
+SQL injection occurs when untrusted input is improperly incorporated into SQL queries.

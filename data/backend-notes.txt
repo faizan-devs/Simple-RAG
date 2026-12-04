@@ -1,0 +1,20 @@
+
+Node.js is a JavaScript runtime built on the V8 engine.
+
+Express.js is a web framework for Node.js. It helps developers build APIs and web applications.
+
+Middleware functions in Express can access the request object, response object, and the next middleware function.
+
+JWT stands for JSON Web Token. It is commonly used for authentication and authorization.
+
+PostgreSQL is an open-source relational database management system.
+
+Indexes in PostgreSQL improve query performance by allowing the database to find records more efficiently.
+
+Redis is an in-memory data store commonly used for caching, rate limiting, and session management.
+
+RAG stands for Retrieval-Augmented Generation. It combines information retrieval with language model generation.
+
+Embeddings convert text into numerical vectors that represent semantic meaning.
+
+Cosine similarity measures the similarity between two vectors based on their angle.
