@@ -1,6 +1,6 @@
 import { generateEmbeddings } from './embeddings.js';
 import { getRecords } from './vectorStore.js';
-import { cosineSimilarity } from '../../utils/similarity.js';
+import { cosineSimilarity } from '../utils/similarity.js';
 
 export async function retrieveDocuments(question, topK = 4) {
 	const [questionEmbedding] = await generateEmbeddings([question]);
